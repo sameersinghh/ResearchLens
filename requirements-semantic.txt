@@ -1,0 +1,4 @@
+# Optional semantic mode based on the original SPECTER approach.
+# Do not install this for the fastest Streamlit Cloud deployment.
+sentence-transformers>=3,<6
+torch>=2.2,<3
